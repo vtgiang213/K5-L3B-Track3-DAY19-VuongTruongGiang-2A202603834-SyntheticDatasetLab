@@ -1,0 +1,104 @@
+[
+  {
+    "id": "VI02",
+    "source": "Dự án Build Phase (TasqFlow): eval/datasets/resolver_bilingual_v1.json",
+    "input": {"text": "mai 9h", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": "2026-11-25", "time": "09:00"}
+  },
+  {
+    "id": "VI05",
+    "source": "Dự án Build Phase (TasqFlow): eval/datasets/resolver_bilingual_v1.json",
+    "input": {"text": "thứ 2 tuần sau 10h", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": "2026-11-30", "time": "10:00"}
+  },
+  {
+    "id": "VI08",
+    "source": "Dự án Build Phase (TasqFlow): eval/datasets/resolver_bilingual_v1.json",
+    "input": {"text": "ngày mai", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": "2026-11-25", "time": null}
+  },
+  {
+    "id": "VI11",
+    "source": "Dự án Build Phase (TasqFlow): eval/datasets/resolver_bilingual_v1.json",
+    "input": {"text": "sang mai 9h", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": "2026-11-25", "time": "09:00"}
+  },
+  {
+    "id": "VI12",
+    "source": "Dự án Build Phase (TasqFlow): eval/datasets/resolver_bilingual_v1.json",
+    "input": {"text": "một hôm thuận tiện", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": null, "time": null}
+  },
+  {
+    "id": "VI13",
+    "source": "Dự án Build Phase (TasqFlow): eval/datasets/resolver_bilingual_v1.json",
+    "input": {"text": "25 giờ ngày mai", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": null, "time": null}
+  },
+  {
+    "id": "VI14",
+    "source": "Dự án Build Phase (TasqFlow): eval/datasets/resolver_bilingual_v1.json",
+    "input": {"text": "31/02/2026", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": null, "time": null}
+  },
+  {
+    "id": "D19-01",
+    "source": "Lab 19: đổi ngày tham chiếu của VI02 sang cuối tháng",
+    "input": {"text": "mai 9h", "sent_at": "2026-11-30T10:00:00+07:00"},
+    "expected": {"date": "2026-12-01", "time": "09:00"}
+  },
+  {
+    "id": "D19-02",
+    "source": "Lab 19: cộng phút qua nửa đêm và cuối tháng",
+    "input": {"text": "30 phút nữa", "sent_at": "2026-11-30T23:45:00+07:00"},
+    "expected": {"date": "2026-12-01", "time": "00:15"}
+  },
+  {
+    "id": "D19-03",
+    "source": "Lab 19: cộng ngày qua cuối năm và giữ giờ chưa xác định",
+    "input": {"text": "2 ngày nữa", "sent_at": "2026-12-30T10:00:00+07:00"},
+    "expected": {"date": "2027-01-01", "time": null}
+  },
+  {
+    "id": "D19-04",
+    "source": "Lab 19, tin nhắn giao việc giả lập: hạn chót, không dấu, giờ nói miệng",
+    "input": {"text": "gui bao cao trc 2h ruoi chieu mai", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": "2026-11-25", "time": "14:30"}
+  },
+  {
+    "id": "D19-05",
+    "source": "Lab 19, tin nhắn giao việc giả lập: viết tắt thứ, tin nhắn có dấu lẫn không dấu",
+    "input": {"text": "t2 tuan sau 9h30 họp team nhé", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": "2026-11-30", "time": "09:30"}
+  },
+  {
+    "id": "D19-06",
+    "source": "Lab 19, tin nhắn giao việc giả lập: viết tắt giờ rưỡi trong chat",
+    "input": {"text": "toi nay 8r chot file nha", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": "2026-11-24", "time": "20:30"}
+  },
+  {
+    "id": "D19-07",
+    "source": "Lab 19, tin nhắn giao việc giả lập: giờ kém và nội dung giao việc",
+    "input": {"text": "trua mai 12h kem 15 an com xong hop", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": "2026-11-25", "time": "11:45"}
+  },
+  {
+    "id": "D19-08",
+    "source": "Lab 19, tin nhắn giao việc giả lập: hẹn mơ hồ trong tin nhắn giao việc",
+    "input": {"text": "bua nao ranh a review giup e nha", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": null, "time": null}
+  },
+  {
+    "id": "D19-09",
+    "source": "Lab 19, tin nhắn giao việc giả lập: số lượng trong tin nhắn không phải giờ",
+    "input": {"text": "check lai 30 dong log nay giup minh trong hom nay", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": "2026-11-24", "time": null}
+  },
+  {
+    "id": "D19-10",
+    "source": "Lab 19, tin nhắn giao việc giả lập: lịch demo với cách viết tắt ngày trong tuần",
+    "input": {"text": "chiều t6 này 4h demo cho khách nha", "sent_at": "2026-11-24T10:00:00+07:00"},
+    "expected": {"date": "2026-11-27", "time": "16:00"}
+  }
+]

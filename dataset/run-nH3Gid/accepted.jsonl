@@ -1,0 +1,1 @@
+{"case_id":"VI02","trial":1,"model":"gpt-4.1-mini-2025-04-14","input":{"text":"mai 9h","sent_at":"2026-11-24T10:00:00+07:00"},"expected":{"date":"2026-11-25","time":"09:00"},"raw_output":"{\"date\":\"2026-11-25\",\"time\":\"09:00\"}","status":"PASS","reason":"Khớp đáp án"}

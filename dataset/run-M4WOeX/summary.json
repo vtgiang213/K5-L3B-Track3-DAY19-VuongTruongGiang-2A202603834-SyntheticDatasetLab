@@ -1,0 +1,30 @@
+{
+  "model": "gpt-4.1-mini",
+  "temperature": 0.7,
+  "trials_per_case": 3,
+  "instructions": "Đọc cụm thời gian trong trường text hoặc tìm mốc hẹn, hạn chót trong tin nhắn giao việc ngắn. Dựa vào sent_at và dùng giờ Việt Nam (UTC+07:00). Bỏ qua các con số chỉ số lượng hoặc nội dung công việc. Với hạn chót như trước X hoặc trc X, trả đúng mốc X. Chỉ trả một object JSON có đúng hai trường date (YYYY-MM-DD hoặc null) và time (HH:MM, 24 giờ, hoặc null). Nếu xác định được ngày nhưng cụm không nêu giờ, đặt time là null. Nếu không xác định được ngày hoặc giờ nào, hoặc ngày giờ ghi trong tin nhắn không hợp lệ, đặt cả date và time là null.",
+  "case_ids": [
+    "VI02",
+    "VI05",
+    "VI08",
+    "VI11",
+    "VI12",
+    "VI13",
+    "VI14",
+    "D19-01",
+    "D19-02",
+    "D19-03",
+    "D19-04",
+    "D19-05",
+    "D19-06",
+    "D19-07",
+    "D19-08",
+    "D19-09",
+    "D19-10"
+  ],
+  "planned": 51,
+  "generated": 51,
+  "accepted": 39,
+  "rejected": 12,
+  "request_error": null
+}

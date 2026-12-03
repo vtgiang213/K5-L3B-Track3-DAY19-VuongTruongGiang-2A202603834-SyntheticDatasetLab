@@ -1,0 +1,13 @@
+{
+  "model": "gpt-4.1-mini",
+  "temperature": 0.7,
+  "trials_per_case": 1,
+  "case_ids": [
+    "VI02"
+  ],
+  "planned": 1,
+  "generated": 1,
+  "accepted": 1,
+  "rejected": 0,
+  "request_error": null
+}
